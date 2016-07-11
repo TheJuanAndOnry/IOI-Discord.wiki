@@ -1,4 +1,4 @@
-I.O.I Discord Custom Commands Directory:
+*I.O.I Discord Custom Commands Directory:*
 
 ~dealwithit
 ~triggered
