@@ -25,7 +25,7 @@ I.O.I Discord Custom Commands Directory:
 ~fuckyea
 ~god
 ~dafuq
-~ResidentSleeper
+~
 ~hwaiting
 ~smol
 ~bimil
